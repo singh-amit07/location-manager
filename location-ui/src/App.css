@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background: #f4f5ff;
+}
+
+.layout {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    width: 260px;
+    background: linear-gradient( 180deg, #1727a0, #293fff );
+    color: white;
+    padding: 30px;
+}
+
+    .sidebar h2 {
+        margin-bottom: 50px;
+    }
+
+    .sidebar li {
+        list-style: none;
+        padding: 18px;
+        margin-bottom: 12px;
+        border-radius: 14px;
+        cursor: pointer;
+    }
+
+.active {
+    background: #5660ff;
+}
+
+.main {
+    flex: 1;
+    padding: 30px;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.user {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #5f5cff;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.left {
+    width: 400px;
+}
+
+.card,
+.tableCard,
+.stats {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+    .card input,
+    .card select {
+        padding: 15px;
+        border-radius: 12px;
+        border: 1px solid #ddd;
+    }
+
+    .card button {
+        padding: 16px;
+        border: none;
+        background: #5456ff;
+        color: white;
+        border-radius: 12px;
+    }
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.tableCard {
+    flex: 1;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 20px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+    td button {
+        border: none;
+        padding: 10px;
+        margin-right: 10px;
+        border-radius: 10px;
+    }
